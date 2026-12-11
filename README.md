@@ -24,5 +24,5 @@ Building high-converting **SaaS Dashboards**, **Web3 Frontends**, and **Modern W
 ![Vite](https://shields.io)
 
 ### 📌 Featured Live Projects
-- **[Nexus SaaS Analytics Dashboard](https://netlify.app)** — *Full-featured admin panel with interactive charts, customer management, and multi-theme support.*
+- **[Nexus SaaS Analytics Dashboard](https://vahid-saas-analytics-dashboa.netlify.app/)** — *Full-featured admin panel with interactive charts, customer management, and multi-theme support.*
 - **[Aether AI — 3D Startup Landing Page](https://vahid-aether-3d-landing.netlify.app)** — *Modern SaaS & AI operations landing page with interactive 3D hero and clean UI.*
